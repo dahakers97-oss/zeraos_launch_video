@@ -500,6 +500,10 @@ export const ZeraOSLaunch: React.FC = () => {
       <Sequence from={1710} durationInFrames={330}><Scene7SectorsAndKinetic /></Sequence>
       <Sequence from={2040} durationInFrames={240}><Scene8Outro /></Sequence>
       <Audio src={staticFile("voiceover.mp3")} volume={1} />
+      <Audio
+        src={staticFile("bg-music.mp3")}
+        volume={(f) => (f > 2190 ? Math.max(0, 0.18 * (1 - (f - 2190) / 90)) : 0.18)}
+      />
     </AbsoluteFill>
   );
 };
