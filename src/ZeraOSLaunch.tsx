@@ -232,13 +232,13 @@ const Outro: React.FC = () => {
 
 export const ZeraOSLaunch: React.FC = () => (
   <AbsoluteFill style={{fontFamily:"Inter, ui-sans-serif, system-ui, sans-serif"}}>
-    <Sequence from={0} durationInFrames={375}><Hook/></Sequence>
-    <Sequence from={375} durationInFrames={450}><Problem/></Sequence>
-    <Sequence from={825} durationInFrames={450}><BrandReveal/></Sequence>
-    <Sequence from={1275} durationInFrames={600}><Architecture/></Sequence>
-    <Sequence from={1875} durationInFrames={675}><Verification/></Sequence>
-    <Sequence from={2550} durationInFrames={750}><Bento/></Sequence>
-    <Sequence from={3300} durationInFrames={675}><UseCases/></Sequence>
-    <Sequence from={3975} durationInFrames={525}><Outro/></Sequence>
+    <Sequence from={0} durationInFrames={120}><Hook/></Sequence>
+    <Sequence from={120} durationInFrames={390}><Problem/></Sequence>
+    <Sequence from={510} durationInFrames={240}><BrandReveal/></Sequence>
+    <Sequence from={750} durationInFrames={300}><Architecture/></Sequence>
+    <Sequence from={1050} durationInFrames={330}><Verification/></Sequence>
+    <Sequence from={1380} durationInFrames={330}><Bento/></Sequence>
+    <Sequence from={1710} durationInFrames={330}><UseCases/></Sequence>
+    <Sequence from={2040} durationInFrames={240}><Outro/></Sequence>
   </AbsoluteFill>
 );
