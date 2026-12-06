@@ -258,7 +258,7 @@ const Scene3RevealVortex: React.FC = () => {
               borderRadius: 12,
               fontWeight: 800,
               fontSize: 14,
-              color: "#1E293B",
+              color: "#E2E8F0",
             }}
           >
             {tag}
@@ -296,36 +296,36 @@ const Scene4Architecture: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#090D16",
+        backgroundColor: "#FAFAFC",
         justifyContent: "center",
         alignItems: "center",
         fontFamily: "Inter, system-ui, sans-serif",
-        color: "#FFFFFF",
+        color: "#0F172A",
         transform: `scale(${zoom})`,
       }}
     >
-      <div style={{ fontSize: 14, letterSpacing: 4, color: "#38BDF8", fontWeight: 700, marginBottom: 12 }}>
+      <div style={{ fontSize: 14, letterSpacing: 4, color: "#2563EB", fontWeight: 700, marginBottom: 12 }}>
         NEURO-SYMBOLIC ENGINE
       </div>
       <div style={{ fontSize: 52, fontWeight: 800, marginBottom: 50 }}>Reason. Prove. Execute.</div>
       <div style={{ display: "flex", alignItems: "center", gap: 40 }}>
-        <div style={{ width: 440, padding: 36, borderRadius: 24, backgroundColor: "#111827", border: "1.5px solid #1E293B" }}>
-          <div style={{ fontSize: 13, color: "#818CF8", fontWeight: 800, marginBottom: 8 }}>01 / NEURAL LAYER</div>
+        <div style={{ width: 440, padding: 36, borderRadius: 24, backgroundColor: "#FFFFFF", border: "1.5px solid #E2E8F0" }}>
+          <div style={{ fontSize: 13, color: "#4F46E5", fontWeight: 800, marginBottom: 8 }}>01 / NEURAL LAYER</div>
           <div style={{ fontSize: 30, fontWeight: 800 }}>Neural Reasoning</div>
-          <div style={{ fontSize: 17, color: "#94A3B8", marginTop: 10 }}>
+          <div style={{ fontSize: 17, color: "#475569", marginTop: 10 }}>
             Intent decomposition & multi-step agent planning
           </div>
         </div>
-        <div style={{ width: 220, height: 4, backgroundColor: "#1E293B", position: "relative", borderRadius: 4 }}>
-          <div style={{ position: "absolute", top: -28, left: "50%", transform: "translateX(-50%)", fontSize: 11, fontWeight: 800, color: "#38BDF8", whiteSpace: "nowrap" }}>
+        <div style={{ width: 220, height: 4, backgroundColor: "#E2E8F0", position: "relative", borderRadius: 4 }}>
+          <div style={{ position: "absolute", top: -28, left: "50%", transform: "translateX(-50%)", fontSize: 11, fontWeight: 800, color: "#2563EB", whiteSpace: "nowrap" }}>
             FORMAL PROOF GATE
           </div>
-          <div style={{ width: 18, height: 18, borderRadius: "50%", backgroundColor: "#38BDF8", boxShadow: "0 0 20px #38BDF8", position: "absolute", top: -7, left: "50%", transform: `translateX(${pulseX}px)` }} />
+          <div style={{ width: 18, height: 18, borderRadius: "50%", backgroundColor: "#2563EB", boxShadow: "0 0 20px #2563EB", position: "absolute", top: -7, left: "50%", transform: `translateX(${pulseX}px)` }} />
         </div>
-        <div style={{ width: 440, padding: 36, borderRadius: 24, backgroundColor: "#111827", border: "1.5px solid #0EA5E9", boxShadow: "0 0 45px rgba(14, 165, 233, 0.2)" }}>
-          <div style={{ fontSize: 13, color: "#38BDF8", fontWeight: 800, marginBottom: 8 }}>02 / SYMBOLIC KERNEL</div>
+        <div style={{ width: 440, padding: 36, borderRadius: 24, backgroundColor: "#FFFFFF", border: "1.5px solid #0EA5E9", boxShadow: "0 0 45px rgba(14, 165, 233, 0.2)" }}>
+          <div style={{ fontSize: 13, color: "#2563EB", fontWeight: 800, marginBottom: 8 }}>02 / SYMBOLIC KERNEL</div>
           <div style={{ fontSize: 30, fontWeight: 800 }}>Z3 5.4.1 WASM</div>
-          <div style={{ fontSize: 17, color: "#94A3B8", marginTop: 10 }}>
+          <div style={{ fontSize: 17, color: "#475569", marginTop: 10 }}>
             Embedded theorem prover • Mathematical constraint validation
           </div>
         </div>
@@ -352,28 +352,28 @@ const Scene5Verification: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#090D16",
+        backgroundColor: "#FAFAFC",
         justifyContent: "center",
         alignItems: "center",
         fontFamily: "Inter, system-ui, sans-serif",
-        color: "#FFFFFF",
+        color: "#0F172A",
         transform: `scale(${zoom})`,
       }}
     >
-      <div style={{ fontSize: 14, letterSpacing: 4, color: "#10B981", fontWeight: 700, marginBottom: 12 }}>
+      <div style={{ fontSize: 14, letterSpacing: 4, color: "#059669", fontWeight: 700, marginBottom: 12 }}>
         MILLISECOND VERIFICATION
       </div>
       <div style={{ fontSize: 50, fontWeight: 800, marginBottom: 42 }}>No action without proof.</div>
-      <div style={{ width: 840, backgroundColor: "#111827", borderRadius: 24, padding: 36, border: "1.5px solid #1E293B" }}>
+      <div style={{ width: 840, backgroundColor: "#FFFFFF", borderRadius: 24, padding: 36, border: "1.5px solid #E2E8F0" }}>
         {rows.map((r, i) => (
-          <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "20px 0", borderBottom: i < 2 ? "1px solid #1E293B" : "none", fontSize: 22, fontWeight: 600 }}>
+          <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "20px 0", borderBottom: i < 2 ? "1px solid #E2E8F0" : "none", fontSize: 22, fontWeight: 600 }}>
             <span>{r.label}</span>
-            <span style={{ padding: "6px 16px", borderRadius: 8, fontSize: 15, fontWeight: 800, backgroundColor: r.done ? "rgba(16, 185, 129, 0.15)" : "rgba(148, 163, 184, 0.1)", color: r.done ? "#10B981" : "#64748B" }}>
+            <span style={{ padding: "6px 16px", borderRadius: 8, fontSize: 15, fontWeight: 800, backgroundColor: r.done ? "rgba(16, 185, 129, 0.15)" : "rgba(148, 163, 184, 0.1)", color: r.done ? "#059669" : "#64748B" }}>
               {r.done ? "✓ MATHEMATICALLY PROVEN" : "VERIFYING..."}
             </span>
           </div>
         ))}
-        <div style={{ marginTop: 28, opacity: badgePop, transform: `scale(${0.92 + badgePop * 0.08})`, backgroundColor: "rgba(16, 185, 129, 0.16)", border: "1.5px solid #10B981", color: "#34D399", padding: "16px 24px", borderRadius: 14, textAlign: "center", fontSize: 22, fontWeight: 800 }}>
+        <div style={{ marginTop: 28, opacity: badgePop, transform: `scale(${0.92 + badgePop * 0.08})`, backgroundColor: "rgba(16, 185, 129, 0.16)", border: "1.5px solid #059669", color: "#059669", padding: "16px 24px", borderRadius: 14, textAlign: "center", fontSize: 22, fontWeight: 800 }}>
           0% Hallucination Guarantee • Verified in 3.8ms
         </div>
       </div>
@@ -400,18 +400,18 @@ const Scene6Capabilities: React.FC = () => {
   ];
 
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0B1120", justifyContent: "center", alignItems: "center", fontFamily: "Inter, system-ui, sans-serif", color: "#FFFFFF" }}>
+    <AbsoluteFill style={{ backgroundColor: "#FAFAFC", justifyContent: "center", alignItems: "center", fontFamily: "Inter, system-ui, sans-serif", color: "#0F172A" }}>
       <CursorBadge label="ZeraOS Kernel" color="#2563EB" x={cur.x} y={cur.y} />
-      <div style={{ fontSize: 14, letterSpacing: 4, color: "#60A5FA", fontWeight: 700, marginBottom: 10 }}>BUILT FOR ENTERPRISE SCALE</div>
+      <div style={{ fontSize: 14, letterSpacing: 4, color: "#2563EB", fontWeight: 700, marginBottom: 10 }}>BUILT FOR ENTERPRISE SCALE</div>
       <div style={{ fontSize: 48, fontWeight: 800, marginBottom: 42 }}>Control at every layer.</div>
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 26, width: 1060 }}>
         {cards.map((c, idx) => {
           const isActive = idx === activeIdx;
           return (
-            <div key={idx} style={{ backgroundColor: isActive ? "#172554" : "#111827", border: isActive ? "2px solid #3B82F6" : "1.5px solid #1E293B", transform: `scale(${isActive ? 1.03 : 0.99})`, padding: 32, borderRadius: 22 }}>
-              <div style={{ fontSize: 13, fontWeight: 800, color: "#60A5FA", marginBottom: 8 }}>{c.num} / CAPABILITY</div>
+            <div key={idx} style={{ backgroundColor: isActive ? "#EFF6FF" : "#FFFFFF", border: isActive ? "2px solid #3B82F6" : "1.5px solid #E2E8F0", transform: `scale(${isActive ? 1.03 : 0.99})`, padding: 32, borderRadius: 22 }}>
+              <div style={{ fontSize: 13, fontWeight: 800, color: "#2563EB", marginBottom: 8 }}>{c.num} / CAPABILITY</div>
               <div style={{ fontSize: 26, fontWeight: 800, marginBottom: 8 }}>{c.title}</div>
-              <div style={{ fontSize: 17, color: idx === 3 && frame > 260 ? "#34D399" : "#94A3B8", fontWeight: 600 }}>{c.desc}</div>
+              <div style={{ fontSize: 17, color: idx === 3 && frame > 260 ? "#059669" : "#475569", fontWeight: 600 }}>{c.desc}</div>
             </div>
           );
         })}
@@ -427,13 +427,13 @@ const Scene7SectorsAndKinetic: React.FC = () => {
   if (frame >= 210) {
     const step = Math.floor((frame - 210) / 40);
     const slides = [
-      { bg: "#0F172A", fg: "#38BDF8", top: "CONNECT", main: "Enterprise ERP & Core Banking" },
-      { bg: "#1E1B4B", fg: "#A78BFA", top: "VERIFY WITH", main: "Z3 Formal Theorem Prover" },
-      { bg: "#064E3B", fg: "#34D399", top: "GUARANTEE", main: "Zero Hallucinations in Production" },
+      { bg: "#0F172A", fg: "#2563EB", top: "CONNECT", main: "Enterprise ERP & Core Banking" },
+      { bg: "#F8FAFC", fg: "#4F46E5", top: "VERIFY WITH", main: "Z3 Formal Theorem Prover" },
+      { bg: "#064E3B", fg: "#059669", top: "GUARANTEE", main: "Zero Hallucinations in Production" },
     ];
     const s = slides[Math.min(2, step)];
     return (
-      <AbsoluteFill style={{ backgroundColor: s.bg, justifyContent: "center", alignItems: "center", fontFamily: "Inter, system-ui, sans-serif", color: "#FFFFFF" }}>
+      <AbsoluteFill style={{ backgroundColor: s.bg, justifyContent: "center", alignItems: "center", fontFamily: "Inter, system-ui, sans-serif", color: "#0F172A" }}>
         <div style={{ fontSize: 24, fontWeight: 800, letterSpacing: 5, color: s.fg, marginBottom: 14 }}>{s.top}</div>
         <div style={{ fontSize: 64, fontWeight: 900, textAlign: "center", maxWidth: 1200 }}>{s.main}</div>
       </AbsoluteFill>
@@ -477,10 +477,10 @@ const Scene8Outro: React.FC = () => {
         <Img src={staticFile("zeraos-logo.png")} style={{ width: 140, height: 140, objectFit: "contain", margin: "0 auto 18px" }} />
         <div style={{ fontSize: 64, fontWeight: 900, color: "#0F172A", letterSpacing: -2 }}>ZeraOS</div>
         <div style={{ fontSize: 26, fontWeight: 600, color: "#475569", marginTop: 10 }}>Deploy with mathematical certainty.</div>
-        <div style={{ marginTop: 26, display: "inline-block", backgroundColor: "#2563EB", color: "#FFFFFF", padding: "14px 34px", borderRadius: 999, fontSize: 24, fontWeight: 800 }}>
+        <div style={{ marginTop: 26, display: "inline-block", backgroundColor: "#2563EB", color: "#0F172A", padding: "14px 34px", borderRadius: 999, fontSize: 24, fontWeight: 800 }}>
           zeraos.ai
         </div>
-        <div style={{ marginTop: 48, fontSize: 13, fontWeight: 700, letterSpacing: 3, color: "#94A3B8" }}>
+        <div style={{ marginTop: 48, fontSize: 13, fontWeight: 700, letterSpacing: 3, color: "#475569" }}>
           ZERAOS PRIVATE LIMITED
         </div>
       </div>
