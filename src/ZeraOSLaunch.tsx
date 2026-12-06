@@ -1,8 +1,9 @@
+import { Audio } from "remotion";
 import React from "react";
 import {
   AbsoluteFill, Sequence, Img, staticFile, useCurrentFrame, useVideoConfig,
   interpolate, spring, Easing
-} , Audio, staticFile } from "remotion";
+} from "remotion";
 
 const WHITE = "#FFFFFF";
 const DARK = "#09090B";
