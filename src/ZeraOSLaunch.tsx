@@ -52,7 +52,7 @@ const Hook: React.FC = () => {
   const box= spring({frame:f-10,fps,config:{damping:18,stiffness:100}});
   const badges= spring({frame:f-125,fps,config:{damping:12,stiffness:150}});
   return <AbsoluteFill style={{background:WHITE, color:"#111113", justifyContent:"center", alignItems:"center"}}>
-      <Audio src={staticFile("voiceover.mp3")} volume={1} />
+      
       
     <BrandCorner/>
     <div style={{position:"absolute", top:155, textAlign:"center"}}>
@@ -241,5 +241,6 @@ export const ZeraOSLaunch: React.FC = () => (
     <Sequence from={1380} durationInFrames={330}><Bento/></Sequence>
     <Sequence from={1710} durationInFrames={330}><UseCases/></Sequence>
     <Sequence from={2040} durationInFrames={240}><Outro/></Sequence>
-  </AbsoluteFill>
+        <Audio src={staticFile("voiceover.mp3")} volume={1} />
+    </AbsoluteFill>
 );
