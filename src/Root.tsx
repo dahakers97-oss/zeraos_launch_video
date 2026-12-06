@@ -1,14 +1,18 @@
-import React from "react";
-import {Composition} from "remotion";
-import {ZeraOSLaunch} from "./ZeraOSLaunch";
+import "./style.css";
+import { Composition } from "remotion";
+import { ZeraOSLaunch } from "./ZeraOSLaunch";
 
-export const RemotionRoot: React.FC = () => (
-  <Composition
-    id="ZeraOSLaunch"
-    component={ZeraOSLaunch}
-    durationInFrames={3600}
-    fps={60}
-    width={1920}
-    height={1080}
-  />
-);
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition
+        id="ZeraOSLaunch"
+        component={ZeraOSLaunch}
+        durationInFrames={2280}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+    </>
+  );
+};

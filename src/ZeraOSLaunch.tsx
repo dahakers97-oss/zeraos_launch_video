@@ -2,7 +2,7 @@ import React from "react";
 import {
   AbsoluteFill, Sequence, Img, staticFile, useCurrentFrame, useVideoConfig,
   interpolate, spring, Easing
-} from "remotion";
+} , Audio, staticFile } from "remotion";
 
 const WHITE = "#FFFFFF";
 const DARK = "#09090B";
@@ -51,6 +51,7 @@ const Hook: React.FC = () => {
   const box= spring({frame:f-10,fps,config:{damping:18,stiffness:100}});
   const badges= spring({frame:f-125,fps,config:{damping:12,stiffness:150}});
   return <AbsoluteFill style={{background:WHITE, color:"#111113", justifyContent:"center", alignItems:"center"}}>
+      <Audio src={staticFile("voiceover.mp3")} />
     <BrandCorner/>
     <div style={{position:"absolute", top:155, textAlign:"center"}}>
       <div style={{fontSize:17, color:"#777780", letterSpacing:".18em", fontWeight:700, textTransform:"uppercase"}}>FROM INTENT TO OUTCOME</div>
@@ -230,13 +231,13 @@ const Outro: React.FC = () => {
 
 export const ZeraOSLaunch: React.FC = () => (
   <AbsoluteFill style={{fontFamily:"Inter, ui-sans-serif, system-ui, sans-serif"}}>
-    <Sequence from={0} durationInFrames={300}><Hook/></Sequence>
-    <Sequence from={300} durationInFrames={360}><Problem/></Sequence>
-    <Sequence from={660} durationInFrames={360}><BrandReveal/></Sequence>
-    <Sequence from={1020} durationInFrames={480}><Architecture/></Sequence>
-    <Sequence from={1500} durationInFrames={540}><Verification/></Sequence>
-    <Sequence from={2040} durationInFrames={600}><Bento/></Sequence>
-    <Sequence from={2640} durationInFrames={540}><UseCases/></Sequence>
-    <Sequence from={3180} durationInFrames={420}><Outro/></Sequence>
+    <Sequence from={0} durationInFrames={375}><Hook/></Sequence>
+    <Sequence from={375} durationInFrames={450}><Problem/></Sequence>
+    <Sequence from={825} durationInFrames={450}><BrandReveal/></Sequence>
+    <Sequence from={1275} durationInFrames={600}><Architecture/></Sequence>
+    <Sequence from={1875} durationInFrames={675}><Verification/></Sequence>
+    <Sequence from={2550} durationInFrames={750}><Bento/></Sequence>
+    <Sequence from={3300} durationInFrames={675}><UseCases/></Sequence>
+    <Sequence from={3975} durationInFrames={525}><Outro/></Sequence>
   </AbsoluteFill>
 );
