@@ -52,7 +52,8 @@ const Hook: React.FC = () => {
   const box= spring({frame:f-10,fps,config:{damping:18,stiffness:100}});
   const badges= spring({frame:f-125,fps,config:{damping:12,stiffness:150}});
   return <AbsoluteFill style={{background:WHITE, color:"#111113", justifyContent:"center", alignItems:"center"}}>
-      <Audio src={staticFile("voiceover.mp3")} />
+      <Audio src={staticFile("voiceover.mp3")} volume={1} />
+      
     <BrandCorner/>
     <div style={{position:"absolute", top:155, textAlign:"center"}}>
       <div style={{fontSize:17, color:"#777780", letterSpacing:".18em", fontWeight:700, textTransform:"uppercase"}}>FROM INTENT TO OUTCOME</div>
@@ -232,8 +233,8 @@ const Outro: React.FC = () => {
 
 export const ZeraOSLaunch: React.FC = () => (
   <AbsoluteFill style={{fontFamily:"Inter, ui-sans-serif, system-ui, sans-serif"}}>
-    <Sequence from={0} durationInFrames={120}><Hook/></Sequence>
-    <Sequence from={120} durationInFrames={390}><Problem/></Sequence>
+    <Sequence from={0} durationInFrames={150}><Hook/></Sequence>
+    <Sequence from={150} durationInFrames={360}><Problem/></Sequence>
     <Sequence from={510} durationInFrames={240}><BrandReveal/></Sequence>
     <Sequence from={750} durationInFrames={300}><Architecture/></Sequence>
     <Sequence from={1050} durationInFrames={330}><Verification/></Sequence>
